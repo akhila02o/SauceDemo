@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-13T00:04:11 IST" name="Suite" finished-at="2025-12-13T00:04:54 IST" duration-ms="42842">
+    <groups>
+    </groups>
+    <test started-at="2025-12-13T00:04:11 IST" name="Test" finished-at="2025-12-13T00:04:54 IST" duration-ms="42842">
+      <class name="testPkg.SdCheckoutTest">
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:42 IST" name="aftertest" finished-at="2025-12-13T00:04:42 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="testCheckout()[pri:1, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:42 IST" name="testCheckout" finished-at="2025-12-13T00:04:45 IST" duration-ms="2176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckout -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:45 IST" name="aftertest" finished-at="2025-12-13T00:04:45 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="Checkouttest()[pri:2, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:45 IST" name="Checkouttest" finished-at="2025-12-13T00:04:47 IST" duration-ms="2582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Checkouttest -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:47 IST" name="aftertest" finished-at="2025-12-13T00:04:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="continuebuttonclicktest()[pri:3, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:47 IST" name="continuebuttonclicktest" finished-at="2025-12-13T00:04:49 IST" duration-ms="2173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continuebuttonclicktest -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:49 IST" name="aftertest" finished-at="2025-12-13T00:04:49 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="finishbuttonclicktest()[pri:4, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:49 IST" name="finishbuttonclicktest" finished-at="2025-12-13T00:04:51 IST" duration-ms="2142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishbuttonclicktest -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:51 IST" name="aftertest" finished-at="2025-12-13T00:04:51 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="backhomebuttonclicktest()[pri:5, instance:testPkg.SdCheckoutTest@7eac9008]" started-at="2025-12-13T00:04:51 IST" name="backhomebuttonclicktest" finished-at="2025-12-13T00:04:54 IST" duration-ms="2200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backhomebuttonclicktest -->
+      </class> <!-- testPkg.SdCheckoutTest -->
+      <class name="testPkg.SdHomeTest">
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="aftertest" finished-at="2025-12-13T00:04:29 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="verifyHomePageTitle()[pri:1, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="verifyHomePageTitle" finished-at="2025-12-13T00:04:29 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="aftertest" finished-at="2025-12-13T00:04:29 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="textverify()[pri:2, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="textverify" finished-at="2025-12-13T00:04:29 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textverify -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="aftertest" finished-at="2025-12-13T00:04:29 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="DropdownList()[pri:3, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:29 IST" name="DropdownList" finished-at="2025-12-13T00:04:31 IST" duration-ms="2383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DropdownList -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:31 IST" name="aftertest" finished-at="2025-12-13T00:04:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="AddAlltocart()[pri:4, instance:testPkg.SdHomeTest@3cd3e762]" started-at="2025-12-13T00:04:31 IST" name="AddAlltocart" finished-at="2025-12-13T00:04:40 IST" duration-ms="8843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddAlltocart -->
+      </class> <!-- testPkg.SdHomeTest -->
+      <class name="testPkg.SdCartTest">
+        <test-method signature="Carttextverify()[pri:0, instance:testPkg.SdCartTest@1fa121e2]" started-at="2025-12-13T00:04:40 IST" name="Carttextverify" finished-at="2025-12-13T00:04:40 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Carttextverify -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCartTest@1fa121e2]" started-at="2025-12-13T00:04:40 IST" name="aftertest" finished-at="2025-12-13T00:04:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdCartTest@1fa121e2]" started-at="2025-12-13T00:04:40 IST" name="aftertest" finished-at="2025-12-13T00:04:40 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="testcartclick()[pri:0, instance:testPkg.SdCartTest@1fa121e2]" started-at="2025-12-13T00:04:40 IST" name="testcartclick" finished-at="2025-12-13T00:04:42 IST" duration-ms="2161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcartclick -->
+      </class> <!-- testPkg.SdCartTest -->
+      <class name="testPkg.SdLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testPkg.SdLoginTest@1e800aaa]" started-at="2025-12-13T00:04:11 IST" name="setup" finished-at="2025-12-13T00:04:26 IST" duration-ms="15145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:testPkg.SdLoginTest@1e800aaa]" started-at="2025-12-13T00:04:26 IST" name="aftertest" finished-at="2025-12-13T00:04:26 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method signature="Sdlogintest()[pri:0, instance:testPkg.SdLoginTest@1e800aaa]" started-at="2025-12-13T00:04:26 IST" name="Sdlogintest" finished-at="2025-12-13T00:04:29 IST" duration-ms="2589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Sdlogintest -->
+      </class> <!-- testPkg.SdLoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
